@@ -89,7 +89,7 @@ export default function ServicesGrid() {
     <section
       ref={sectionRef}
       id="services"
-      className="px-6 py-28 md:px-10 md:py-36"
+      className="scroll-mt-28 px-6 py-28 md:scroll-mt-32 md:px-10 md:py-36"
     >
       <div className="mx-auto max-w-7xl">
         <div ref={headerRef} className="mb-16 md:mb-24">

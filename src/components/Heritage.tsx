@@ -60,7 +60,7 @@ export default function Heritage() {
     <section
       ref={sectionRef}
       id="heritage"
-      className="overflow-hidden px-6 py-28 md:px-10 md:py-36"
+      className="scroll-mt-28 overflow-hidden px-6 py-28 md:scroll-mt-32 md:px-10 md:py-36"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-0">
         <div

@@ -43,7 +43,7 @@ export default function ContactSection() {
     <section
       ref={sectionRef}
       id="contact"
-      className="border-t border-champagne/10 px-6 py-28 md:px-10 md:py-36"
+      className="scroll-mt-28 border-t border-champagne/10 px-6 py-28 md:scroll-mt-32 md:px-10 md:py-36"
     >
       <div className="mx-auto max-w-7xl">
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">

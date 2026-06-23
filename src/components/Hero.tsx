@@ -10,7 +10,6 @@ export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const progressRef = useRef<HTMLDivElement>(null);
-  const scrollRef = useRef<HTMLDivElement>(null);
   const bgRefs = useRef<(HTMLDivElement | null)[]>([]);
   const progressTween = useRef<gsap.core.Tween | null>(null);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -80,13 +79,7 @@ export default function Hero() {
         );
       }
 
-      if (activeIndex === 0 && scrollRef.current) {
-        gsap.fromTo(
-          scrollRef.current,
-          { autoAlpha: 0 },
-          { autoAlpha: 1, duration: 0.8, delay: 1 }
-        );
-      }
+
 
       startProgress();
     }, sectionRef);
@@ -195,15 +188,6 @@ export default function Hero() {
         </div>
       </div>
 
-      <div
-        ref={scrollRef}
-        className="absolute bottom-8 right-8 z-10 hidden flex-col items-center gap-3 md:flex"
-      >
-        <span className="font-sans text-[9px] uppercase tracking-[0.3em] text-platinum-muted">
-          Scroll
-        </span>
-        <span className="block h-12 w-px bg-gradient-to-b from-champagne/60 to-transparent" />
-      </div>
     </section>
   );
 }

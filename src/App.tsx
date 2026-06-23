@@ -8,6 +8,7 @@ import PopularServices from "./components/PopularServices";
 import Heritage from "./components/Heritage";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
 import { LoadingProvider } from "./context/LoadingContext";
 
 export default function App() {
@@ -42,6 +43,7 @@ export default function App() {
           <ContactSection />
         </main>
         <Footer />
+        {isLoaded && <ScrollToTop />}
       </div>
     </LoadingProvider>
   );
