@@ -9,6 +9,7 @@ import Heritage from "./components/Heritage";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
+import CursorFollower from "./components/CursorFollower";
 import { LoadingProvider } from "./context/LoadingContext";
 
 export default function App() {
@@ -44,6 +45,7 @@ export default function App() {
         </main>
         <Footer />
         {isLoaded && <ScrollToTop />}
+        {isLoaded && <CursorFollower />}
       </div>
     </LoadingProvider>
   );
