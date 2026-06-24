@@ -63,7 +63,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     line2: "Join Our Exclusive Car Wash Membership",
     cta: "Book Now",
     image:
-      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1920&q=80",
+      "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1920&q=80",
   },
 ];
 
@@ -97,7 +97,7 @@ export const SERVICES: Service[] = [
       "Experience luxury on wheels with premium car wash services. Expert team, on-demand scheduling, and meticulous attention to detail.",
     price: "Membership starts at 150 AED",
     image:
-      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=80",
     index: "02",
   },
   {
